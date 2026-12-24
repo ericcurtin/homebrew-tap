@@ -22,8 +22,8 @@ class Vmmbox < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/ericcurtin/vmmbox/releases/download/v0.1.50/vmmbox-aarch64-apple-darwin"
-      sha256 "07d2afa962b79cd802a8b9b9f0a0afc7abb85eac21519cb39ef82ba8af23cd33"
+      url "https://github.com/ericcurtin/vmmbox/releases/download/v0.1.51/vmmbox-aarch64-apple-darwin"
+      sha256 "8ce0a15fb7cc1b900fed8e0029764709fc1c1568a10b65efc01b43f2d0e956c6"
     end
   end
 
@@ -34,12 +34,12 @@ class Vmmbox < Formula
 
     # Homebrew on Linux runs on x86_64 and arm64 only, and both have a build.
     on_intel do
-      url "https://github.com/ericcurtin/vmmbox/releases/download/v0.1.50/vmmbox-x86_64-unknown-linux-musl"
-      sha256 "a7736c90302a853bac504387846f87323eadfbd32fafb0bcb433199535565fde"
+      url "https://github.com/ericcurtin/vmmbox/releases/download/v0.1.51/vmmbox-x86_64-unknown-linux-musl"
+      sha256 "0ce7f29a128c0dec235d1ce79c5a61d2b7f7ed56712ef354e65c692ca55a7055"
     end
     on_arm do
-      url "https://github.com/ericcurtin/vmmbox/releases/download/v0.1.50/vmmbox-aarch64-unknown-linux-musl"
-      sha256 "18eeb4755ea1e1730d0cd604c57e4f804ee104adb89000bbc1077093123878e6"
+      url "https://github.com/ericcurtin/vmmbox/releases/download/v0.1.51/vmmbox-aarch64-unknown-linux-musl"
+      sha256 "54004ef739d87562d12ed547b09a9c5562cef27ed5bc35bcf4ff4921b39d8432"
     end
   end
 
